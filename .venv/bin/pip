@@ -1,0 +1,6 @@
+#!/Users/kirtanpatel/PycharmProjects/day-61-starting-files-flask-secrets/.venv/bin/python3.12
+import sys
+from pip._internal.cli.main import main
+if __name__ == '__main__':
+    sys.argv[0] = sys.argv[0].removesuffix('.exe')
+    sys.exit(main())
